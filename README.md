@@ -24,13 +24,15 @@ Driven by a love for **decentralization** and **advanced algorithms**, I’m alw
 
 A global decentralized ecosystem built entirely in **Rust**. Nebula aims to provide the foundation for a **peer-to-peer digital world** — open, autonomous, and economically self-sustaining.
 
-**Ecosystem Components:**
+🔗 https://github.com/Nebula-ecosystem
 
-* ⚙️ **Kadnet** — Peer-to-peer networking layer (Kademlia DHT in Rust).
-* 🗃️ **CosmaDB** — Distributed, fault-tolerant database optimized for Kadnet.
-* ⛓️ **NebulisChain** — Custom blockchain for incentives and governance.
-* 🛒 **NebulaStore** — Decentralized app registry and distribution layer.
-* 💬 **Nebula Apps** — Open source decentralized applications within the Nebula ecosystem, built on top of its core protocols.
+## Ecosystem Components
+
+- ⚙️ **Kadnet** — Peer-to-peer networking layer (Kademlia DHT in Rust).
+- 🗃️ **CosmaDB** — Distributed, fault-tolerant database optimized for Kadnet.
+- ⛓️ **NebulisChain** — Custom blockchain for incentives and governance.
+- 🛒 **NebulaStore** — Decentralized app registry and distribution layer.
+- 💬 **Nebula Apps** — Open source decentralized applications within the Nebula ecosystem, built on top of its core protocols.
 
 ---
 
