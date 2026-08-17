@@ -8,7 +8,7 @@ Computer Science student, always exploring something new: cryptography, distribu
 
 ## Tech Stack
 
-**Languages** — Rust · Haskell · Python · PHP · C · C++ · Swift · Assembly
+**Languages** — Rust · Haskell · Python · PHP · C · C++ · Swift · Assembly · Odin
 
 **Frontend & Web** — JavaScript · TypeScript · HTML5 · CSS3 · Svelte · SvelteKit · Tailwind CSS · GraphQL
 
